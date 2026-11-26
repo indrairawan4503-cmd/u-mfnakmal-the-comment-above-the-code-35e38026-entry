@@ -1,0 +1,1 @@
+DO NOT TOUCH calculateTotal(). Three devs tried to clean it up: one quit, one took up gardening, and the third stares at it in standup — renaming one variable made every invoice print in Latin.
